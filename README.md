@@ -1,4 +1,4 @@
-# muse-max-bridge
+# muse-eeg-osc
 
 Streams raw EEG from a Muse 2 headband into Max/MSP over OSC, and can save every sample to a CSV file at the same time.
 
@@ -38,7 +38,7 @@ Terminal 2, start the bridge:
 python3 muse_raw_bridge.py --csv session01.csv
 ```
 
-Then open `max/muse_mtr_recorder.maxpat` in Max. Values should appear in the number boxes. Click `record`, then `stop`, then `play` to replay the take. `write muse_take.txt` saves the take to a text file.
+Then open `muse_mtr_recorder.maxpat` in Max. Values should appear in the number boxes. Click `record`, then `stop`, then `play` to replay the take. `write muse_take.txt` saves the take to a text file.
 
 ## Options
 
