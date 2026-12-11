@@ -1,0 +1,7 @@
+# recorded sessions (personal EEG data)
+*.csv
+muse_take*.txt
+
+__pycache__/
+*.pyc
+.DS_Store
