@@ -1,0 +1,3 @@
+muselsl
+pylsl
+python-osc
